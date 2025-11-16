@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "home": "Home",
+    "blog": "Blog",
+    "cv": "CV",
+    "contact": "Contact"
+  },
+  "home": {
+    "title": "Lawyer Blog",
+    "subtitle": "Legal insights and professional expertise",
+    "recentPosts": "Recent Posts",
+    "readMore": "Read More"
+  },
+  "blog": {
+    "title": "Blog",
+    "allPosts": "All Posts",
+    "noPosts": "No posts found",
+    "publishedOn": "Published on",
+    "by": "by",
+    "tags": "Tags",
+    "categories": "Categories",
+    "relatedPosts": "Related Posts",
+    "search": "Search posts...",
+    "filterByCategory": "Filter by Category",
+    "filterByTag": "Filter by Tag",
+    "allCategories": "All Categories",
+    "allTags": "All Tags"
+  },
+  "cv": {
+    "title": "Curriculum Vitae",
+    "education": "Education",
+    "experience": "Experience",
+    "skills": "Skills",
+    "languages": "Languages",
+    "certifications": "Certifications"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in touch",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message. Please try again.",
+    "address": "Address",
+    "phone": "Phone",
+    "emailLabel": "Email"
+  },
+  "common": {
+    "language": "Language",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous"
+  }
+}
+

@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "blog": "Blog",
+    "cv": "Özgeçmiş",
+    "contact": "İletişim"
+  },
+  "home": {
+    "title": "Avukat Blogu",
+    "subtitle": "Hukuki görüşler ve profesyonel uzmanlık",
+    "recentPosts": "Son Yazılar",
+    "readMore": "Devamını Oku"
+  },
+  "blog": {
+    "title": "Blog",
+    "allPosts": "Tüm Yazılar",
+    "noPosts": "Yazı bulunamadı",
+    "publishedOn": "Yayınlanma tarihi",
+    "by": "yazar",
+    "tags": "Etiketler",
+    "categories": "Kategoriler",
+    "relatedPosts": "İlgili Yazılar",
+    "search": "Yazı ara...",
+    "filterByCategory": "Kategoriye Göre Filtrele",
+    "filterByTag": "Etikete Göre Filtrele",
+    "allCategories": "Tüm Kategoriler",
+    "allTags": "Tüm Etiketler"
+  },
+  "cv": {
+    "title": "Özgeçmiş",
+    "education": "Eğitim",
+    "experience": "Deneyim",
+    "skills": "Yetenekler",
+    "languages": "Diller",
+    "certifications": "Sertifikalar"
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "İletişime geçin",
+    "name": "Ad",
+    "email": "E-posta",
+    "message": "Mesaj",
+    "send": "Mesaj Gönder",
+    "sending": "Gönderiliyor...",
+    "success": "Mesaj başarıyla gönderildi!",
+    "error": "Mesaj gönderilemedi. Lütfen tekrar deneyin.",
+    "address": "Adres",
+    "phone": "Telefon",
+    "emailLabel": "E-posta"
+  },
+  "common": {
+    "language": "Dil",
+    "search": "Ara",
+    "loading": "Yükleniyor...",
+    "error": "Hata",
+    "back": "Geri",
+    "next": "Sonraki",
+    "previous": "Önceki"
+  }
+}
+
